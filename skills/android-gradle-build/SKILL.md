@@ -29,8 +29,10 @@ Ortaklaştır.
 ```toml
 [versions]
 # AGP 9.5.0+ artık Gradle 9.6.0 minimum gerektiriyor (kök gradle-wrapper.properties'i
-# de eşlik ettirmeden bu sürüme geçme).
-agp = "9.5.1"
+# de eşlik ettirmeden bu sürüme geçme). 9.5.2, fat AAR'larda Java resource merge
+# hatasını ve Isolated Projects altında implementation(project(...)) sorununu düzeltti;
+# 9.5.3'te ek bir public issue yok.
+agp = "9.5.3"
 kotlin = "2.4.21"
 # KSP sürümleme şeması değişti: artık Kotlin ön ekli değil ("2.1.0-1.0.29" gibi),
 # bağımsız semver ("2.3.x"). 2.3.10+ google/ksp#2964'ü (Kotlin 2.4.0 modül adı
