@@ -33,6 +33,9 @@ Ortaklaştır.
 # hatasını ve Isolated Projects altında implementation(project(...)) sorununu düzeltti;
 # 9.5.3'te ek bir public issue yok.
 agp = "9.5.3"
+# Kotlin 2.5.0 (2 Aralık 2026) stable ama KSP henüz (2.3.15 itibarıyla) desteğini
+# resmen beyan etmiyor — bilinçli olarak erteleniyor, google/ksp releases'te
+# 2.5.0 desteği beyan edilince yükselt.
 kotlin = "2.4.21"
 # KSP sürümleme şeması değişti: artık Kotlin ön ekli değil ("2.1.0-1.0.29" gibi),
 # bağımsız semver ("2.3.x"). 2.3.10+ google/ksp#2964'ü (Kotlin 2.4.0 modül adı
@@ -41,9 +44,17 @@ kotlin = "2.4.21"
 # UYARI: 2.3.13'ü ASLA kullanma — google/ksp#3286, paralel KSP task'larında
 # Hilt aggregating module binding'lerini (ve diğer library sembollerini)
 # sessizce düşürüyor; build hatasız geçer ama DI kırık çıkar. 2.3.14 düzeltiyor.
-ksp = "2.3.14"
-composeBom = "2026.11.01"
-hilt = "2.60.1"
+# 2.3.15 minimum Gradle (8.13+) ve KGP (2.2.10+) sürümlerini zorunlu kılıyor —
+# zaten üstündeyiz, davranış değişikliği yok.
+ksp = "2.3.15"
+# 2026.12.00 Compose 1.13.1'e karşılık geliyor — recomposition tracing'de bir
+# race condition'ı düzelten küçük bir bugfix (2 Aralık).
+composeBom = "2026.12.00"
+# 2.61: map multibinding'de duplicate key tespiti, @AssistedInject validasyonu ve
+# private Kotlin sınıf kontrolü artık varsayılan olarak strict — mevcut modüllerde
+# bu üç alanda sessizce geçen hatalar artık build-time'da patlayabilir, ilk
+# build'den sonra kontrol et (opt-out flag'leri Dagger release notlarında).
+hilt = "2.61"
 coroutines = "1.11.0"
 # 3.x korur 2.x ile forward binary-uyumluluk (Retrofit'in kendi sürüm notları);
 # geçişte tek fark: OkHttp artık Kotlin'de yazılı, bu yüzden transitive bir
