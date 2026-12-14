@@ -5,6 +5,7 @@ Yeni satır her zaman **en üste** eklenir.
 
 | Tarih | Sonuç | PR |
 |---|---|---|
+| 2026-12-14 | Tur #22 — 3 güncelleme (KSP 2.3.15; Hilt 2.60.1 → 2.61, 3 strict-by-default davranış değişikliği notu eklendi; Compose BOM 2026.12.00); Kotlin 2.5.0 bilinçli ertelendi (KSP henüz desteğini beyan etmiyor); `android/skills` sağlıklı | [#23](https://github.com/ahmetoguzer/claude-code-mobile-skills/pull/23) |
 | 2026-12-07 | Tur #21 — 1 güncelleme (AGP 9.5.1 → 9.5.3; 9.5.2 fat AAR Java resource merge hatasını ve Isolated Projects altında implementation(project(...)) sorununu düzeltti); AGP 9.6 henüz resmi sürüm notlarında yok, izlemede; `android/skills` sağlıklı | [#22](https://github.com/ahmetoguzer/claude-code-mobile-skills/pull/22) |
 | 2026-11-30 | Tur #20 — Değişiklik yok. AGP/Compose/Navigation/CameraX/Kotlin/Hilt/coroutines/Retrofit/KSP'de yeni stable sürüm yok; `android/skills`'te sadece küçük bir senkronizasyon (#287, 23 Kasım), örtüşen değişiklik yok; nowinandroid'de bu hafta aktivite yok. Routing eval 58/58 (önceki turlarla birebir aynı, hiçbir skill description'ı değişmedi) | — |
 | 2026-11-23 | Tur #19 — 1 güncelleme (Compose BOM 2026.11.01, Compose 1.13.0 stable); `android/skills`'teki 15 Kasım toplu senkronizasyonu (#279) incelendi, catalog'umuzun önünde olduğu doğrulandı | [#21](https://github.com/ahmetoguzer/claude-code-mobile-skills/pull/21) |
