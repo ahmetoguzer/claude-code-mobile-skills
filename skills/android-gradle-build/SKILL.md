@@ -1,6 +1,6 @@
 ---
 name: android-gradle-build
-last_reviewed: 2026-11
+last_reviewed: 2026-12
 description: >
   Gradle build sistemi uzmanlığı: version catalog (libs.versions.toml), convention plugin'ler
   (buildSrc / build-logic), multi-module Gradle setup, build variant ve flavor yönetimi,
@@ -33,7 +33,7 @@ Ortaklaştır.
 # hatasını ve Isolated Projects altında implementation(project(...)) sorununu düzeltti;
 # 9.5.3'te ek bir public issue yok.
 agp = "9.5.3"
-# Kotlin 2.5.0 (2 Aralık 2026) stable ama KSP henüz (2.3.15 itibarıyla) desteğini
+# Kotlin 2.5.0 (2 Aralık 2026) stable ama KSP henüz (2.3.16 itibarıyla) desteğini
 # resmen beyan etmiyor — bilinçli olarak erteleniyor, google/ksp releases'te
 # 2.5.0 desteği beyan edilince yükselt.
 kotlin = "2.4.21"
@@ -45,8 +45,10 @@ kotlin = "2.4.21"
 # Hilt aggregating module binding'lerini (ve diğer library sembollerini)
 # sessizce düşürüyor; build hatasız geçer ama DI kırık çıkar. 2.3.14 düzeltiyor.
 # 2.3.15 minimum Gradle (8.13+) ve KGP (2.2.10+) sürümlerini zorunlu kılıyor —
-# zaten üstündeyiz, davranış değişikliği yok.
-ksp = "2.3.15"
+# zaten üstündeyiz, davranış değişikliği yok. 2.3.16 processor classloader
+# caching ve incremental build düzeltmeleri getiriyor, Kotlin 2.5.0 desteği
+# henüz beyan edilmiyor.
+ksp = "2.3.16"
 # 2026.12.00 Compose 1.13.1'e karşılık geliyor — recomposition tracing'de bir
 # race condition'ı düzelten küçük bir bugfix (2 Aralık).
 composeBom = "2026.12.00"
